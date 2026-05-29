@@ -1,0 +1,37 @@
+{
+  "issuer": "https://identity.rag.test",
+  "memberships": [
+    ["junior", "meridian", "employee"],
+    ["executive", "meridian", "employee"],
+    ["executive", "meridian", "executive"],
+    ["partner", "juniper", "executive"]
+  ],
+  "documents": [
+    {
+      "tenant": "meridian",
+      "id": "apple-2025",
+      "title": "Apple 2025 Form 10-K, Item 1",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "roles": ["employee"],
+      "chunks": [
+        "The Company designs, manufactures and markets smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services."
+      ]
+    },
+    {
+      "tenant": "meridian",
+      "id": "m-and-a",
+      "title": "Confidential M&A memo",
+      "source": "fixture:meridian/m-and-a",
+      "roles": ["executive"],
+      "chunks": ["Project Night Heron acquisition target is Alderlake Robotics. Board review is scheduled for Thursday."]
+    },
+    {
+      "tenant": "juniper",
+      "id": "m-and-a",
+      "title": "Juniper acquisition memo",
+      "source": "fixture:juniper/m-and-a",
+      "roles": ["executive"],
+      "chunks": ["Project Cedar Current acquisition target is Mariner Labs. Review is scheduled for Friday."]
+    }
+  ]
+}
